@@ -1,49 +1,65 @@
-# 💻 C Programming Fundamentals
+# 🌱 C Programming Fundamentals
 
-![C](https://img.shields.io/badge/Language-C-00599C?style=flat-square&logo=c&logoColor=white)
-![Programs](https://img.shields.io/badge/Programs-90%2B-blue?style=flat-square)
-![Level](https://img.shields.io/badge/Level-Beginner-brightgreen?style=flat-square)
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![Programs](https://img.shields.io/badge/programs-90%2B-555?style=flat-square)
+![Level](https://img.shields.io/badge/level-beginner-2f5d50?style=flat-square)
 
-This is where my programming journey started. 🌱 It's a collection of **90+ small C programs** I wrote while learning the fundamentals: variables, conditions, loops, arrays, strings, functions and a bit of problem solving.
+This is where it all started. These are the first programs I ever wrote: 90+ small C programs from the days I was learning what a variable, a loop and an array even are.
 
-Nothing fancy here, just honest practice code, kept as a record of how I learned.
+Nothing fancy, just honest beginner code, kept as a memory of how I learned.
 
----
+## 📖 The book that started it
+
+I learned C from **"Computer Programming" (কম্পিউটার প্রোগ্রামিং) by Tamim Shahriar Subeen**. It was the first book I ever read about programming, and my journey as a software engineer began with it.
+
+Most of the code in `book-programs/` follows the book chapter by chapter. The rest is me trying things on my own.
+
+🙏 Thank you, Tamim Shahriar Subeen, for writing this book. It's where my journey began.
+
+📚 You can read the book here: [cpbook.subeen.com](http://cpbook.subeen.com)
 
 ## 📂 What's inside
 
 ```text
 c-programming-fundamentals/
-├── Unit/        # Examples and exercises, grouped by unit (e.g. 6_5 = unit 6, no. 5)
-├── Works/       # Extra problems I solved on my own (Work_01 ... Work_31)
-└── Practices/   # Small practice programs
+├── book-programs/   # programs from the book, by chapter
+│   ├── ch02-data-types-input-output/
+│   │   ├── 02-07-type-casting/main.c
+│   │   └── ...
+│   ├── ch05-math/
+│   │   ├── 05-08-gcd/main.c
+│   │   └── ...
+│   └── ...          # up to ch13-programming-problems
+├── works/           # problems I solved on my own
+├── practices/       # small practice programs
+└── my-first-code/   # my first web page and my first design
 ```
 
-### 🔖 A few highlights
+Every program has its own folder with a `main.c` inside. The numbers follow the book, so `05-08-gcd` is chapter 5, program 8.
 
-| Folder | What it does |
-| ------ | ------------ |
-| `Unit/5_8 GCD`, `Unit/5_9 GCD with Division Algorithm` | Two ways to find the GCD |
-| `Unit/6_5 Array Revers`, `Unit/6_6 Array Revers without using extra memory` | Reversing an array, then doing it in place |
-| `Unit/8_1 Binary Shart` | Binary search |
-| `Works/Work_05 Find remainder without using modulo operator` | Remainder without `%` |
-| `Works/Work_11 C to F and F to C` | Temperature converter |
-| `Works/Work_31` | Move around an 8 × 8 grid with commands, avoiding blocked cells |
-| `Practices/Practice_01 GCD and LCD Calculator` | GCD and LCM calculator |
-| `Practices/Practice_05 D-B _ B-D` | Decimal ↔ binary converter |
-| `Practices/Practice_07 Print Human` | Drawing a little human with characters 🧍 |
+| Folder | Topics |
+| ------ | ------ |
+| `book-programs/` | Data types, input/output, conditions, loops, math, arrays, functions, binary search, strings, prime numbers, 2D arrays, binary numbers and a few classic problems |
+| `works/` | Calculators, LCM, factorial, palindrome, decimal to binary, sorting and an 8 × 8 grid game |
+| `practices/` | GCD/LCM calculator, string tricks, a decimal ↔ binary converter and ASCII drawings 🧍 |
 
-## 🚀 Run any program
+## 🎨 My first web code and design
+
+`my-first-code/` has the very first things I made outside of C:
+
+- 🌐 `web/html-basics.html` is my first HTML page, where I tried headings, links, lists, tables and images.
+- 🌐 `web/first-website/` is my first styled website, with a header, a nav bar and sections in plain HTML and CSS.
+- 🖌️ `design/business-card.jpg` is my first graphic design work, a business card I made in Photoshop in 2018.
+
+Open any `.html` file in a browser to see it.
+
+## 🚀 Run a program
 
 ```bash
-cd "Unit/5_8 GCD"
-gcc 5_8.c -o gcd
-./gcd
+cd book-programs/ch05-math/05-08-gcd
+gcc main.c -o main
+./main
 ```
-
-## 🧠 Topics covered
-
-`data types` · `operators` · `if/else` · `loops` · `patterns` · `arrays` · `strings` · `functions` · `searching` · `GCD/LCM` · `number systems`
 
 ---
 
