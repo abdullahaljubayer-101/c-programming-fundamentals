@@ -1,8 +1,16 @@
 # 🌱 C Programming Fundamentals
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![Programs](https://img.shields.io/badge/programs-90%2B-555?style=flat-square)
-![Level](https://img.shields.io/badge/level-beginner-2f5d50?style=flat-square)
+<p>
+  <img alt="C" src="https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white">
+  <img alt="GCC" src="https://img.shields.io/badge/GCC-compiler-4A4A55?style=for-the-badge&logo=gnu&logoColor=white">
+  <img alt="90+ programs" src="https://img.shields.io/badge/programs-90%2B-2F5D50?style=for-the-badge">
+  <img alt="Book chapters 2 to 13" src="https://img.shields.io/badge/book_chapters-2_to_13-E8A33D?style=for-the-badge&logo=bookstack&logoColor=white">
+  <img alt="Level: beginner" src="https://img.shields.io/badge/level-beginner-3FB950?style=for-the-badge">
+</p>
+<p>
+  <img alt="HTML5" src="https://img.shields.io/badge/first_web_code-HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white">
+  <img alt="CSS" src="https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css&logoColor=white">
+</p>
 
 This is where it all started. These are the first programs I ever wrote: 90+ small C programs from the days I was learning what a variable, a loop and an array even are.
 
