@@ -16,7 +16,12 @@ Most of the code in `book-programs/` follows the book chapter by chapter. The re
 
 🙏 Thank you, Tamim Shahriar Subeen, for writing this book. It's where my journey began.
 
-📚 You can read the book here: [cpbook.subeen.com](http://cpbook.subeen.com)
+📚 Want to read it?
+
+- 🛒 Buy the official printed copy: [Computer Programming, 1st Part on Rokomari](https://www.rokomari.com/book/166987/computer-programming-1st-part)
+- 📄 Read the PDF edition: [Computer Programming (C) PDF](https://www.banglabookshelf.com/computer/Bangla/All/1/Complete/Computer%20Programming%20%28C%29%20-%20by%20Tamim%20Shahriar%20Subeen.pdf)
+- 🌐 The book's website: [cpbook.subeen.com](http://cpbook.subeen.com)
+- ✍️ More books by Subeen sir: [Tamim Shahriar Subeen on Rokomari](https://www.rokomari.com/book/author/4207/tamim-shahriar-subeen)
 
 ## 📂 What's inside
 
