@@ -14,7 +14,7 @@ I learned C from **"Computer Programming" (কম্পিউটার প্র
 
 Most of the code in `book-programs/` follows the book chapter by chapter. The rest is me trying things on my own.
 
-🙏 Thank you, Tamim Shahriar Subeen, for writing this book. It's where my journey began.
+🙏 Thank you, Tamim Shahriar Subeen sir, for writing this book. It's where my journey began.
 
 📚 Want to read it?
 
